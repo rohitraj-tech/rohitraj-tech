@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/developer-banner.svg" width="100%" alt="Rohit Raj — Full-stack developer, backend and problem solving">
+<img src="./assets/developer-banner-orange.svg" width="100%" alt="Rohit Raj — Full-stack developer, backend and problem solving">
 
 **Computer Science Graduate • Open to Software Engineering Opportunities**
 
