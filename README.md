@@ -6,6 +6,7 @@
 
 <a href="mailto:rajrohit77027@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=gmail&amp;logoColor=FB923C" alt="Email"></a>
 <a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=github&amp;logoColor=FB923C" alt="Repositories"></a>
+<a href="https://linkedin.com/in/rohit-raj-sde"><img src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square&amp;logo=linkedin&amp;logoColor=FB923C" alt="LinkedIn"></a>
 
 </div>
 
@@ -45,6 +46,10 @@ I build web applications and enjoy understanding the engineering behind them —
 <a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=rohitraj-tech&amp;show_icons=true&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false&amp;include_all_commits=true" alt="GitHub activity statistics" width="48%"></a>
 <a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj-tech&amp;layout=compact&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false" alt="Languages in public repositories" width="40%"></a>
 
+<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://streak-stats.demolab.com?user=rohitraj-tech&amp;background=0B0B0B&amp;border=39302A&amp;ring=F97316&amp;fire=FB923C&amp;currStreakLabel=FB923C&amp;currStreakNum=FAFAFA&amp;sideNums=D4D4D4&amp;sideLabels=D4D4D4&amp;dates=A3A3A3" width="70%" alt="Contribution streak"></a>
+
+<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitraj-tech&amp;bg_color=0B0B0B&amp;color=FB923C&amp;line=F97316&amp;point=FAFAFA&amp;area=true&amp;area_color=F97316&amp;border_color=39302A" width="100%" alt="Contribution activity graph"></a>
+
 <sub>Public repository language distribution is not a measure of proficiency. Statistics are supplied by an external service.</sub>
 
 [View contribution history on GitHub](https://github.com/rohitraj-tech?tab=overview)
@@ -55,6 +60,6 @@ I build web applications and enjoy understanding the engineering behind them —
 
 <div align="center">
 
-**Build. Learn. Improve.**
+**Open to entry-level software engineering, backend and full-stack opportunities.**
 
 </div>
