@@ -4,8 +4,8 @@
 
 **Computer Science Graduate • Open to Software Engineering Opportunities**
 
-<a href="mailto:rajrohit77027@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&amp;logo=gmail&amp;logoColor=79C0FF" alt="Email"></a>
-<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21262D?style=flat-square&amp;logo=github&amp;logoColor=79C0FF" alt="Repositories"></a>
+<a href="mailto:rajrohit77027@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=gmail&amp;logoColor=FB923C" alt="Email"></a>
+<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=github&amp;logoColor=FB923C" alt="Repositories"></a>
 
 </div>
 
@@ -21,10 +21,10 @@ I build web applications and enjoy understanding the engineering behind them —
 
 | | Technologies |
 | :--- | :--- |
-| Languages | <img src="https://img.shields.io/badge/C%2B%2B-21262D?style=flat-square&amp;logo=cplusplus&amp;logoColor=79C0FF" alt="C++"> <img src="https://img.shields.io/badge/C-21262D?style=flat-square&amp;logo=c&amp;logoColor=79C0FF" alt="C"> <img src="https://img.shields.io/badge/JavaScript-21262D?style=flat-square&amp;logo=javascript&amp;logoColor=79C0FF" alt="JavaScript"> |
-| Frontend | <img src="https://img.shields.io/badge/React-21262D?style=flat-square&amp;logo=react&amp;logoColor=79C0FF" alt="React"> <img src="https://img.shields.io/badge/HTML-21262D?style=flat-square&amp;logo=html5&amp;logoColor=79C0FF" alt="HTML"> <img src="https://img.shields.io/badge/CSS-21262D?style=flat-square&amp;logo=css&amp;logoColor=79C0FF" alt="CSS"> <img src="https://img.shields.io/badge/Tailwind%20CSS-21262D?style=flat-square&amp;logo=tailwindcss&amp;logoColor=79C0FF" alt="Tailwind CSS"> |
-| Backend &amp; databases | <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&amp;logo=nodedotjs&amp;logoColor=79C0FF" alt="Node.js"> <img src="https://img.shields.io/badge/Express-21262D?style=flat-square&amp;logo=express&amp;logoColor=79C0FF" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-21262D?style=flat-square&amp;logo=mongodb&amp;logoColor=79C0FF" alt="MongoDB"> <img src="https://img.shields.io/badge/MySQL-21262D?style=flat-square&amp;logo=mysql&amp;logoColor=79C0FF" alt="MySQL"> |
-| Tools | <img src="https://img.shields.io/badge/Git-21262D?style=flat-square&amp;logo=git&amp;logoColor=79C0FF" alt="Git"> <img src="https://img.shields.io/badge/GitHub-21262D?style=flat-square&amp;logo=github&amp;logoColor=79C0FF" alt="GitHub"> <img src="https://img.shields.io/badge/Postman-21262D?style=flat-square&amp;logo=postman&amp;logoColor=79C0FF" alt="Postman"> <img src="https://img.shields.io/badge/VS%20Code-21262D?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=79C0FF" alt="VS Code"> |
+| Languages | <img src="https://skillicons.dev/icons?i=cpp,c,js&amp;theme=dark" height="42" alt="C++, C, JavaScript"> |
+| Frontend | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&amp;theme=dark" height="42" alt="React, HTML, CSS, Tailwind CSS"> |
+| Backend &amp; databases | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&amp;theme=dark" height="42" alt="Node.js, Express, MongoDB, MySQL"> |
+| Tools | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&amp;theme=dark" height="42" alt="Git, GitHub, Postman, VS Code"> |
 
 ### 🚀 Featured projects
 
@@ -42,8 +42,8 @@ I build web applications and enjoy understanding the engineering behind them —
 
 <div align="center">
 
-<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=rohitraj-tech&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=79C0FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;border_color=30363D&amp;hide_border=false&amp;include_all_commits=true" alt="GitHub activity statistics" width="48%"></a>
-<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj-tech&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=79C0FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;border_color=30363D&amp;hide_border=false" alt="Languages in public repositories" width="40%"></a>
+<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=rohitraj-tech&amp;show_icons=true&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false&amp;include_all_commits=true" alt="GitHub activity statistics" width="48%"></a>
+<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj-tech&amp;layout=compact&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false" alt="Languages in public repositories" width="40%"></a>
 
 <sub>Public repository language distribution is not a measure of proficiency. Statistics are supplied by an external service.</sub>
 
