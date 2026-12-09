@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="185" viewBox="0 0 720 185" role="img" aria-label="TechFlow: Responsive business website. Client-side form; no backend">
+<rect x="1" y="1" width="718" height="183" rx="17" fill="#101A2D" stroke="#34435F"/><rect x="1" y="1" width="5" height="183" rx="2.5" fill="#A6A0FF"/>
+<rect x="558" y="26" width="135" height="133" rx="13" fill="#16243C" stroke="#34435F"/>
+<g transform="translate(568 34)" stroke="#A6A0FF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="20" width="92" height="75" rx="7"/><path d="M12 39H104M25 54H51V78H25ZM64 55H91M64 67H91M64 79H82"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="26" y="33" font-size="12" font-weight="700" letter-spacing="1.7" fill="#A6A0FF">02 / WEB DEVELOPMENT</text><text x="25" y="72" font-size="32" font-weight="700" fill="#F4F7FD">TechFlow</text><text x="26" y="100" font-size="18" fill="#D1DBF0">Responsive business website</text><text x="26" y="130" font-size="16" fill="#A9B9D7">HTML · CSS · JavaScript</text><text x="26" y="158" font-size="14" fill="#A6A0FF">Client-side form; no backend</text></g></svg>
