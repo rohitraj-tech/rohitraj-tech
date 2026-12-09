@@ -6,7 +6,6 @@
 
 <a href="mailto:rajrohit77027@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=gmail&amp;logoColor=FB923C" alt="Email"></a>
 <a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=github&amp;logoColor=FB923C" alt="Repositories"></a>
-<a href="https://linkedin.com/in/rohit-raj-sde"><img src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square&amp;logo=linkedin&amp;logoColor=FB923C" alt="LinkedIn"></a>
 
 </div>
 
