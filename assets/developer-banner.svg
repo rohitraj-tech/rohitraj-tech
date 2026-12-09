@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
 <title id="title">Rohit Raj — Full-stack developer</title><desc id="desc">Software engineering, MERN stack and C++ problem solving.</desc>
-<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient><linearGradient id="line" x2="100%" y2="0%"><stop stop-color="#58A6FF"/><stop offset=".55" stop-color="#58A6FF"/><stop offset="1" stop-color="#58A6FF"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8B949E" opacity=".13"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="218" rx="17" fill="url(#bg)" stroke="#30363D"/><rect x="2" y="2" width="1196" height="216" rx="16" fill="url(#dots)"/>
-<g fill="none" stroke="#58A6FF" stroke-width="1.5" opacity=".18"><path d="M0 168H90L164 94H230M0 190H110L180 120H230M1200 48H1110L1036 122H970M1200 26H1090L1020 96H970"/><circle cx="230" cy="94" r="4"/><circle cx="230" cy="120" r="4"/><circle cx="970" cy="122" r="4"/><circle cx="970" cy="96" r="4"/></g>
-<text x="600" y="41" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="4" font-weight="600" fill="#79C0FF">HELLO, WORLD.</text>
-<text x="600" y="111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="67" letter-spacing="-1.8" font-weight="700" fill="#F0F6FC">Rohit Raj</text>
-<text x="600" y="151" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#C9D1D9">Full-Stack Developer  ·  Backend &amp; Problem Solving</text>
-<text x="600" y="184" text-anchor="middle" font-family="monospace" font-size="17" fill="#8B949E">JavaScript / MERN / C++</text>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0B0B0B"/><stop offset="1" stop-color="#171717"/></linearGradient><linearGradient id="line" x2="100%" y2="0%"><stop stop-color="#F97316"/><stop offset=".55" stop-color="#F97316"/><stop offset="1" stop-color="#F97316"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A3A3A3" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="218" rx="17" fill="url(#bg)" stroke="#39302A"/><rect x="2" y="2" width="1196" height="216" rx="16" fill="url(#dots)"/>
+<g fill="none" stroke="#F97316" stroke-width="1.5" opacity=".18"><path d="M0 168H90L164 94H230M0 190H110L180 120H230M1200 48H1110L1036 122H970M1200 26H1090L1020 96H970"/><circle cx="230" cy="94" r="4"/><circle cx="230" cy="120" r="4"/><circle cx="970" cy="122" r="4"/><circle cx="970" cy="96" r="4"/></g>
+<text x="600" y="41" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="4" font-weight="600" fill="#FB923C">HELLO, WORLD.</text>
+<text x="600" y="111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="67" letter-spacing="-1.8" font-weight="700" fill="#FAFAFA">Rohit Raj</text>
+<text x="600" y="151" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#D4D4D4">Full-Stack Developer  ·  Backend &amp; Problem Solving</text>
+<text x="600" y="184" text-anchor="middle" font-family="monospace" font-size="17" fill="#A3A3A3">JavaScript / MERN / C++</text>
 <rect x="410" y="204" width="380" height="3" rx="1.5" fill="url(#line)"/>
 </svg>
