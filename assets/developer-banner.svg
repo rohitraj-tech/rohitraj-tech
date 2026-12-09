@@ -1,36 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
-<title id="t">Rohit Raj | Software developer</title><desc id="d">Full-stack development, backend engineering, and problem solving with C++.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D1B"/><stop offset="1" stop-color="#172541"/></linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39E7D2"/><stop offset="1" stop-color="#858BFF"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#645BFF" stop-opacity=".24"/><stop offset="1" stop-color="#645BFF" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#8095C7" stroke-opacity=".09"/></pattern>
-<clipPath id="clip"><rect width="1200" height="330" rx="24"/></clipPath>
-</defs>
-<g clip-path="url(#clip)">
-<rect width="1200" height="330" fill="url(#bg)"/><rect width="1200" height="330" fill="url(#grid)"/><ellipse cx="1000" cy="120" rx="420" ry="270" fill="url(#glow)"/>
-<rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<rect x="58" y="38" width="255" height="34" rx="17" fill="#132C35" stroke="#2A645F"/>
-<circle cx="77" cy="55" r="4.5" fill="#45E4C8"/><text x="91" y="60" font-size="13" font-weight="700" letter-spacing="2" fill="#A1F5E4">OPEN TO SDE ROLES</text>
-<text x="54" y="148" font-size="73" font-weight="700" fill="#F7FAFF" letter-spacing="-2">Rohit Raj</text>
-<text x="58" y="192" font-size="26" fill="#D4DFF6" font-weight="600">Software Developer / Full Stack</text>
-<text x="58" y="230" font-size="21" fill="#A5B6D3">Building practical web applications with a backend-first mindset.</text>
-<path d="M58 258H719" stroke="#384665"/>
-<text x="58" y="287" font-size="16" fill="#80E4D9" font-family="monospace">MERN</text><text x="143" y="287" font-size="16" fill="#8497BC">/</text>
-<text x="167" y="287" font-size="16" fill="#80E4D9" font-family="monospace">REST APIs</text><text x="275" y="287" font-size="16" fill="#8497BC">/</text>
-<text x="300" y="287" font-size="16" fill="#80E4D9" font-family="monospace">C++ &amp; DSA</text>
-</g>
-<g transform="translate(775 53)">
-<rect width="365" height="224" rx="16" fill="#0A1428" stroke="#394A70" stroke-width="1.5"/>
-<path d="M0 37H365" stroke="#344363"/><circle cx="19" cy="18" r="4.5" fill="#F08D9B"/><circle cx="34" cy="18" r="4.5" fill="#EDC781"/><circle cx="49" cy="18" r="4.5" fill="#60D9B6"/>
-<text x="182" y="23" font-size="12" text-anchor="middle" font-family="monospace" fill="#B3C2DE">developer.js</text>
-<g font-family="monospace" font-size="17">
-<text x="22" y="72" fill="#AD9AFF">const</text><text x="82" y="72" fill="#E5EDFF"> focus = {</text>
-<text x="35" y="106" fill="#9BAED2">stack:</text><text x="120" y="106" fill="#7DE5C4">'MERN',</text>
-<text x="35" y="140" fill="#9BAED2">language:</text><text x="145" y="140" fill="#7DE5C4">'C++',</text>
-<text x="35" y="174" fill="#9BAED2">goal:</text><text x="120" y="174" fill="#7DE5C4">'Build &amp; learn'</text>
-<text x="22" y="202" fill="#E5EDFF">};</text>
-</g></g></g>
-<rect x="1" y="1" width="1198" height="328" rx="23" fill="none" stroke="#334564"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Rohit Raj — Full-stack developer</title><desc id="desc">Software engineering, MERN stack and C++ problem solving.</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0D1224"/><stop offset="1" stop-color="#20224C"/></linearGradient><linearGradient id="line" x2="100%" y2="0%"><stop stop-color="#51E5D1"/><stop offset=".55" stop-color="#7AA2FF"/><stop offset="1" stop-color="#BC98FF"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#C7D4FF" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="218" rx="17" fill="url(#bg)" stroke="#414568"/><rect x="2" y="2" width="1196" height="216" rx="16" fill="url(#dots)"/>
+<g fill="none" stroke="#8293DE" stroke-width="1.5" opacity=".25"><path d="M0 168H90L164 94H230M0 190H110L180 120H230M1200 48H1110L1036 122H970M1200 26H1090L1020 96H970"/><circle cx="230" cy="94" r="4"/><circle cx="230" cy="120" r="4"/><circle cx="970" cy="122" r="4"/><circle cx="970" cy="96" r="4"/></g>
+<text x="600" y="41" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="4" font-weight="600" fill="#89E8DA">HELLO, WORLD.</text>
+<text x="600" y="111" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="67" letter-spacing="-1.8" font-weight="700" fill="#F6F8FF">Rohit Raj</text>
+<text x="600" y="151" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#D6DFFF">Full-Stack Developer  ·  Backend &amp; Problem Solving</text>
+<text x="600" y="184" text-anchor="middle" font-family="monospace" font-size="17" fill="#A9B7E5">JavaScript / MERN / C++</text>
+<rect x="410" y="204" width="380" height="3" rx="1.5" fill="url(#line)"/>
 </svg>
