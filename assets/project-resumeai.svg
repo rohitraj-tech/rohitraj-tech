@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="185" viewBox="0 0 720 185" role="img" aria-label="ResumeAI: Resume review workflow. Simulated AI and authentication">
+<rect x="1" y="1" width="718" height="183" rx="17" fill="#101A2D" stroke="#34435F"/><rect x="1" y="1" width="5" height="183" rx="2.5" fill="#70E3D4"/>
+<rect x="558" y="26" width="135" height="133" rx="13" fill="#16243C" stroke="#34435F"/>
+<g transform="translate(568 34)" stroke="#70E3D4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="13" width="66" height="89" rx="8"/><path d="M40 36H76M40 51H76M40 66H65M40 81H68"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="26" y="33" font-size="12" font-weight="700" letter-spacing="1.7" fill="#70E3D4">01 / FRONTEND PROTOTYPE</text><text x="25" y="72" font-size="32" font-weight="700" fill="#F4F7FD">ResumeAI</text><text x="26" y="100" font-size="18" fill="#D1DBF0">Resume review workflow</text><text x="26" y="130" font-size="16" fill="#A9B9D7">Upload UI · Score breakdown · Feedback</text><text x="26" y="158" font-size="14" fill="#70E3D4">Simulated AI and authentication</text></g></svg>
