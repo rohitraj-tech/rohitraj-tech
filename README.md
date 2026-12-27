@@ -28,11 +28,22 @@ I build web applications and enjoy understanding the engineering behind them —
 
 ### 🚀 Featured projects
 
-| Project | Engineering highlights | Stack |
+#### Open-source projects I maintain
+
+| Project | Engineering highlights | License |
 | :--- | :--- | :--- |
-| [**ResumeAI**](https://github.com/rohitraj-tech/AI---Resume) | Interactive resume review workflow, score breakdown and feedback UI. Public prototype with simulated analysis and authentication. | HTML, CSS, JS |
-| [**TechFlow**](https://github.com/rohitraj-tech/Landing-page) | Responsive business landing page, mobile navigation and client-side form validation; simulated submission. | HTML, CSS, JS |
-| [**Algorithm Lab**](https://github.com/rohitraj-tech/DAA-for-VTU-Exam) | 13 academic algorithm source files: sorting, shortest paths, spanning trees, knapsack and backtracking. | C |
+| [**SketchBoard**](https://github.com/rohitraj-tech/SketchBoard) | Local-first whiteboard with a Canvas 2D engine, IndexedDB recovery and real-time collaborative editing using Socket.IO and MongoDB. [Contributing](https://github.com/rohitraj-tech/SketchBoard/blob/master/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/SketchBoard/issues) | MIT |
+| [**RaagOne**](https://github.com/rohitraj-tech/RaagOne) | Browser-based, low-data player for user-owned or authorized audio; offline readiness, listening-budget estimates and IndexedDB storage. [Contributing](https://github.com/rohitraj-tech/RaagOne/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/RaagOne/issues) | MIT |
+
+Both projects have documented local setup, known limitations and contribution guidance. Reproducible bug reports and feature suggestions are welcome.
+
+#### Additional engineering projects
+
+| Project | Engineering highlights | Status |
+| :--- | :--- | :--- |
+| [**ResumeLens AI**](https://github.com/rohitraj-tech/ResumeLens-ai) | MERN resume-to-job-description analysis, version management and evidence-linked feedback. | Portfolio project; mock analysis provider by default |
+| [**E-commerce QA Automation Suite**](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite) | Selenium regression tests, manual test traceability, CI configuration and Postman/Newman checks for a demo checkout workflow. | Learning and QA demonstration |
+| [**Algorithm Lab**](https://github.com/rohitraj-tech/DAA-for-VTU-Exam) | Academic algorithm implementations covering sorting, graphs, dynamic programming and backtracking. | Academic project |
 
 ### 🧩 Engineering interests
 
