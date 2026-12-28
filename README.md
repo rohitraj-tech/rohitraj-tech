@@ -2,74 +2,47 @@
 
 <img src="./assets/developer-banner-orange.svg" width="100%" alt="Rohit Raj — Full-stack developer, backend and problem solving">
 
-**Computer Science Graduate • Open to Software Engineering Opportunities**
+**Computer Science Graduate · Software Engineering · Open Source**
 
-<a href="mailto:rajrohit77027@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=gmail&amp;logoColor=FB923C" alt="Email"></a>
-<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=github&amp;logoColor=FB923C" alt="Repositories"></a>
+[Email](mailto:rajrohit77027@gmail.com) · [Repositories](https://github.com/rohitraj-tech?tab=repositories) · [Contribution history](https://github.com/rohitraj-tech?tab=overview)
 
 </div>
 
-### 👨‍💻 About me
+## About me
 
-I build web applications and enjoy understanding the engineering behind them — from responsive interfaces to APIs, databases and algorithms.
+I'm Rohit Raj, a 2026 Computer Science graduate building and maintaining web applications. I focus on backend and full-stack development, reliable APIs, and testable software. I'm exploring system design, test automation, and performance engineering while preparing for entry-level software engineering roles.
 
-- **Focus:** Full-stack development with MERN and backend engineering.
-- **Learning:** System design, automated testing and scalable application architecture.
-- **Problem solving:** Data structures and algorithms in C++.
+## Selected open-source projects
 
-### ⚡ Tech stack
+I maintain these four MIT-licensed repositories. Each includes setup instructions, contribution guidance, security reporting and documented limitations.
 
-| | Technologies |
+| Project | What it demonstrates | Engineering evidence |
+| :--- | :--- | :--- |
+| **[SketchBoard](https://github.com/rohitraj-tech/SketchBoard)** | Local-first collaborative whiteboard; Canvas 2D engine, IndexedDB recovery, offline edits, Socket.IO and MongoDB transactions. | [System design](https://github.com/rohitraj-tech/SketchBoard/blob/master/docs/SYSTEM_DESIGN.md) · [Testing](https://github.com/rohitraj-tech/SketchBoard/blob/master/docs/TESTING.md) · [CI](https://github.com/rohitraj-tech/SketchBoard/actions) |
+| **[RaagOne](https://github.com/rohitraj-tech/RaagOne)** | Low-data PWA for user-owned and authorized audio; listening-budget estimates and offline readiness. Release-candidate project. | [Changelog](https://github.com/rohitraj-tech/RaagOne/blob/main/CHANGELOG.md) · [Performance](https://github.com/rohitraj-tech/RaagOne/blob/main/docs/performance-report.md) · [CI](https://github.com/rohitraj-tech/RaagOne/actions) |
+| **[ResumeLens AI](https://github.com/rohitraj-tech/ResumeLens-ai)** | MERN resume-to-job-description comparison, evidence-linked feedback and analysis workflows. Portfolio app; mock provider by default. | [Implementation status](https://github.com/rohitraj-tech/ResumeLens-ai/blob/main/IMPLEMENTATION_STATUS.md) · [Test report](https://github.com/rohitraj-tech/ResumeLens-ai/blob/main/docs/TEST_REPORT.md) · [CI](https://github.com/rohitraj-tech/ResumeLens-ai/actions) |
+| **[E-commerce QA Suite](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite)** | Selenium and Mocha regression suite, manual-test traceability, API checks and QualityOps dashboard for a demo application. | [Test design](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite/blob/main/README.md) · [CI](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite/actions) · [Open issue](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite/issues/1) |
+
+Bug reports and feature suggestions are welcome. Start with the contribution guide in the relevant repository.
+
+## Technologies I work with
+
+| Area | Technologies |
 | :--- | :--- |
-| Languages | <img src="https://skillicons.dev/icons?i=cpp,c,js&amp;theme=dark" height="42" alt="C++, C, JavaScript"> |
-| Frontend | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&amp;theme=dark" height="42" alt="React, HTML, CSS, Tailwind CSS"> |
-| Backend &amp; databases | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&amp;theme=dark" height="42" alt="Node.js, Express, MongoDB, MySQL"> |
-| Tools | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&amp;theme=dark" height="42" alt="Git, GitHub, Postman, VS Code"> |
+| Programming | C++, C, JavaScript, TypeScript |
+| Frontend | React, HTML, CSS, Tailwind CSS |
+| Backend & data | Node.js, Express, REST APIs, MongoDB, MySQL |
+| Testing & tooling | Selenium, Postman, Git, GitHub Actions, npm |
 
-### 🚀 Featured projects
+## Engineering interests
 
-#### Open-source projects I maintain
+API design · Database modeling · Authentication · System design · Reliability · Automated testing
 
-| Project | Engineering highlights | License |
-| :--- | :--- | :--- |
-| [**SketchBoard**](https://github.com/rohitraj-tech/SketchBoard) | Local-first whiteboard with a Canvas 2D engine, IndexedDB recovery and real-time collaborative editing using Socket.IO and MongoDB. [Contributing](https://github.com/rohitraj-tech/SketchBoard/blob/master/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/SketchBoard/issues) | MIT |
-| [**RaagOne**](https://github.com/rohitraj-tech/RaagOne) | Browser-based, low-data player for user-owned or authorized audio; offline readiness, listening-budget estimates and IndexedDB storage. [Contributing](https://github.com/rohitraj-tech/RaagOne/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/RaagOne/issues) | MIT |
-| [**ResumeLens AI**](https://github.com/rohitraj-tech/ResumeLens-ai) | MERN resume-to-job-description analysis and evidence-linked feedback; evolving portfolio project with mock analysis by default. [Contributing](https://github.com/rohitraj-tech/ResumeLens-ai/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/ResumeLens-ai/issues) | MIT |
-| [**E-commerce QA Automation Suite**](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite) | Selenium regression, manual traceability and Postman/Newman checks for a demo checkout workflow; learning and QA demonstration. [Contributing](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/rohitraj-tech/ecommerce-qa-automation-suite/issues) | MIT |
+For academic algorithms and C implementations, see [Algorithm Lab](https://github.com/rohitraj-tech/DAA-for-VTU-Exam).
 
-These projects have documented local setup, known limitations and contribution guidance. Reproducible bug reports and feature suggestions are welcome.
+## Connect
 
-#### Additional engineering projects
+I'm open to entry-level **software engineering, backend, full-stack and QA engineering** opportunities.
 
-| Project | Engineering highlights | Status |
-| :--- | :--- | :--- |
-| [**Algorithm Lab**](https://github.com/rohitraj-tech/DAA-for-VTU-Exam) | Academic algorithm implementations covering sorting, graphs, dynamic programming and backtracking. | Academic project |
+[Contact me by email](mailto:rajrohit77027@gmail.com) · [Browse all projects](https://github.com/rohitraj-tech?tab=repositories)
 
-### 🧩 Engineering interests
-
-`REST API Design`  `Database Modeling`  `Authentication`  `System Design`  `Data Structures`  `Testing`
-
-### 📈 GitHub activity
-
-<div align="center">
-
-<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=rohitraj-tech&amp;show_icons=true&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false&amp;include_all_commits=true" alt="GitHub activity statistics" width="48%"></a>
-<a href="https://github.com/rohitraj-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj-tech&amp;layout=compact&amp;bg_color=0B0B0B&amp;title_color=FB923C&amp;text_color=D4D4D4&amp;icon_color=F97316&amp;border_color=39302A&amp;hide_border=false" alt="Languages in public repositories" width="40%"></a>
-
-<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://streak-stats.demolab.com?user=rohitraj-tech&amp;background=0B0B0B&amp;border=39302A&amp;ring=F97316&amp;fire=FB923C&amp;currStreakLabel=FB923C&amp;currStreakNum=FAFAFA&amp;sideNums=D4D4D4&amp;sideLabels=D4D4D4&amp;dates=A3A3A3" width="70%" alt="Contribution streak"></a>
-
-<a href="https://github.com/rohitraj-tech?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitraj-tech&amp;bg_color=0B0B0B&amp;color=FB923C&amp;line=F97316&amp;point=FAFAFA&amp;area=true&amp;area_color=F97316&amp;border_color=39302A" width="100%" alt="Contribution activity graph"></a>
-
-<sub>Public repository language distribution is not a measure of proficiency. Statistics are supplied by an external service.</sub>
-
-[View contribution history on GitHub](https://github.com/rohitraj-tech?tab=overview)
-
-</div>
-
----
-
-<div align="center">
-
-**Open to entry-level software engineering, backend and full-stack opportunities.**
-
-</div>
